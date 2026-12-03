@@ -1,21 +1,6 @@
 
 
 
-
-
-
-
-
-<h1 align="center">⚛️ 𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 → 𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</h1>   
-
-
-
-
-<br>
-
-
-
-
 <div align="center">
 
 <a href="https://github.com/Dreamerol/AI-STUDIO">
@@ -193,6 +178,20 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 ---
+
+
+
+
+
+
+
+
+
+
+<h1 align="center">⚛️ 𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 → 𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</h1>   
+
+
+
 
 
 
