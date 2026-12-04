@@ -835,6 +835,9 @@ the goal is to understand **why the algorithms work**, not only how to call them
 
 
 
+
+
+
 <br>
 <br>
 
@@ -911,6 +914,9 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
+
+
 <div align="center">
 
 <a href="https://github.com/Dreamerol/CARDFOLIO">
@@ -944,6 +950,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 ---
+
 
 
 
