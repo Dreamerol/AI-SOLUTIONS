@@ -844,7 +844,6 @@ the goal is to understand **why the algorithms work**, not only how to call them
 
 
 
-
 <h2 align="center">⭐ Explore repos & star favorites</h2>
 
 <div align="center">
@@ -865,7 +864,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 </p>
 
 </div>
-
 
 
 
